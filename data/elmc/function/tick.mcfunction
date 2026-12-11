@@ -1,0 +1,1 @@
+execute if score initialized initialized matches 0 run function elmc:initialize
