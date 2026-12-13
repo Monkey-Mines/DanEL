@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:multi_action",
+  "title": { "text": "Extra Life Donations", "color": "aqua" },
+  "columns": 2,
+  "inputs": [
+    {
+      "type": "minecraft:text",
+      "key": "dollars",
+      "label": { "text": "Dollars (Whole Number)", "color": "aqua" },
+      "initial": "0",
+      "max_length": 6
+    },
+    {
+      "type": "minecraft:text",
+      "key": "cents",
+      "label": { "text": "Cents (2 Digits: 00-99)", "color": "aqua" },
+      "initial": "00",
+      "max_length": 2
+    }
+  ],
+  "actions": [
+    {
+      "label": { "text": "Add Amount", "color": "green" },
+      "action": {
+        "type": "dynamic/run_command",
+        "template": "trigger dono_add set $(dollars)$(cents)"
+      }
+    },
+    {
+      "label": { "text": "Subtract Amount", "color": "red" },
+      "action": {
+        "type": "dynamic/run_command",
+        "template": "trigger dono_remove set $(dollars)$(cents)"
+      }
+    }
+  ]
+}

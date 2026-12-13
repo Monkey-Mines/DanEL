@@ -1,0 +1,2 @@
+$scoreboard players display name .Goal total [{"text":"$(goal_label)","bold":true,"color":"aqua"},{"text":"$(goal_amt)","color":"red","bold":true}]
+scoreboard players display numberformat .Goal total blank

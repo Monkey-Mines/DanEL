@@ -1,0 +1,2 @@
+$scoreboard players display name $(slot) total [{"text":"$(amt)","bold":true,"color":"yellow"},{"text":"$(desc)","color":"aqua","bold":false}]
+$scoreboard players display numberformat $(slot) total blank

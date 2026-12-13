@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:multi_action",
+  "title": { "text": "Select Next Milestone", "color": "gold" },
+  "columns": 2,
+  "actions": [
+    { "label": { "text": "$620 - $25k Lifetime",     "color": "yellow" }, "action": { "type": "run_command", "command": "trigger milestones set 2" } },
+    { "label": { "text": "$1500 - Decked Out II",    "color": "yellow" }, "action": { "type": "run_command", "command": "trigger milestones set 3" } },
+    { "label": { "text": "$2500 - $50 Steam Card",   "color": "yellow" }, "action": { "type": "run_command", "command": "trigger milestones set 4" } },
+    { "label": { "text": "$3333 - Dye My Beard",     "color": "yellow" }, "action": { "type": "run_command", "command": "trigger milestones set 5" } },
+    { "label": { "text": "$4000 - Shave My Head",    "color": "yellow" }, "action": { "type": "run_command", "command": "trigger milestones set 6" } },
+    { "label": { "text": "$4377 - New High Score!",  "color": "yellow" }, "action": { "type": "run_command", "command": "trigger milestones set 7" } },
+    { "label": { "text": "$5000 - Extra Life Tattoo","color": "yellow" }, "action": { "type": "run_command", "command": "trigger milestones set 8" } },
+    { "label": { "text": "$5620 - $30k Lifetime",    "color": "yellow" }, "action": { "type": "run_command", "command": "trigger milestones set 9" } }
+  ]
+}
